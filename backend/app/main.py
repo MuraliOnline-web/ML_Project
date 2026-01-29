@@ -5,7 +5,7 @@ from app.api.routes import health, history, predict
 app = FastAPI(title="Stock Price Prediction API")
 
 
-#@app.on_event("startup")
+@app.on_event("startup")
 def startup_event():
     load_resources()
 
